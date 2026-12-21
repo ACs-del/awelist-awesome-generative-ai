@@ -47,6 +47,7 @@ Generative AI refers to algorithms (like GANs, VAEs, and LLMs) that can generate
 - **[DALL·E 3](https://openai.com/dall-e)** – Text-to-image model by OpenAI.
 - **[Midjourney](https://www.midjourney.com/)** – High-quality AI art generator from text prompts.
 - **[Deep Dream Generator](https://deepdreamgenerator.com/)** – Tool for generating dream-like AI art using convolutional neural nets.
+- **[Pictx](https://pictx.ai/)** – Multi-model AI image and video studio with free browser-local Gemini and Veo watermark removers.
 
 ## Music & Audio Generation
 
